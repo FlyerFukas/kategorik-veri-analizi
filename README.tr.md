@@ -1,4 +1,4 @@
-# kategorik-veri-analizi
+# Kategorik Veri Analizi
 
 <p align="center">
   <img src=".github/kapak.gif" alt="1973 Berkeley başvuruları: toplamda erkekler yüzde 44,5, kadınlar yüzde 30,4 kabul almış; altı bölümün dördünde kadınların oranı daha yüksek" width="100%">
@@ -41,7 +41,7 @@ iki_oran_testi(x = c(120, 156), n = c(2400, 2400))
 
 ```r
 # install.packages("remotes")
-remotes::install_github("FlyerFukas/kategorik-veri-analizi")
+remotes::install_github("FlyerFukas/categorical-data-analysis")
 
 library(kategorik)
 kabul <- t(apply(UCBAdmissions, 1:2, sum))   # Berkeley tablosu, R ile geliyor
@@ -66,7 +66,7 @@ Her sonuç denetlediği varsayımları da yazar. Biri bozulursa yerine hangi tes
 
 450 otomatik kontrol var. Sonuçlar R'nin `chisq.test`, `prop.test`, `fisher.test` ve `glm` fonksiyonlarıyla, ayrıca `vcd` ve `MASS` paketleriyle karşılaştırılıyor. Yöntem seçerken [seçim rehberine](dokuman/SECIM-REHBERI.md) bakabilirsin, sık yapılan yanlışlar da orada.
 
-İlgili: çarpık ya da sıralı veri için [parametrik-olmayan](https://github.com/FlyerFukas/parametrik-olmayan), regresyon için [regresyon-analizi](https://github.com/FlyerFukas/regresyon-analizi).
+İlgili: çarpık ya da sıralı veri için [nonparametric-tests](https://github.com/FlyerFukas/nonparametric-tests), regresyon için [regression-analysis](https://github.com/FlyerFukas/regression-analysis).
 
 ## Lisans
 

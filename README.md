@@ -1,4 +1,4 @@
-# kategorik-veri-analizi
+# Categorical Data Analysis
 
 <p align="center">
   <img src=".github/kapak.gif" alt="Berkeley admissions in 1973: men 44.5 percent and women 30.4 percent overall, yet women lead in four of six departments" width="100%">
@@ -41,7 +41,7 @@ Many tools stop at the p value. Here the interval and the effect size arrive in 
 
 ```r
 # install.packages("remotes")
-remotes::install_github("FlyerFukas/kategorik-veri-analizi")
+remotes::install_github("FlyerFukas/categorical-data-analysis")
 
 library(kategorik)
 kabul <- t(apply(UCBAdmissions, 1:2, sum))   # the Berkeley table, built into R
@@ -68,7 +68,7 @@ Every result also lists the assumptions it checked. If one fails, it names the t
 
 450 automated checks. Results are compared with R's own `chisq.test`, `prop.test`, `fisher.test` and `glm`, and with the `vcd` and `MASS` packages. A [guide to choosing a method](dokuman/SECIM-REHBERI.md) (in Turkish) covers the usual mistakes.
 
-Related: [parametrik-olmayan](https://github.com/FlyerFukas/parametrik-olmayan) for skewed or ranked data, [regresyon-analizi](https://github.com/FlyerFukas/regresyon-analizi) for regression.
+Related: [nonparametric-tests](https://github.com/FlyerFukas/nonparametric-tests) for skewed or ranked data, [regression-analysis](https://github.com/FlyerFukas/regression-analysis) for regression.
 
 ## Licence
 
