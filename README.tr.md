@@ -16,7 +16,7 @@
   <a href="#dene">Dene</a> · <a href="#hangi-soru-hangi-fonksiyon">Hangi soru, hangi fonksiyon</a> · <a href="#neden-güvenesin">Neden güvenesin</a> · <a href="README.md">English</a>
 </p>
 
-1973'te Berkeley'in en büyük altı bölümü başvuran erkeklerin %44,5'ini, kadınların %30,4'ünü kabul etmiş. Tablo çok açık görünüyor. Aynı başvuruları bölüm bölüm ayırınca altı bölümün dördünde kadınların kabul oranı daha yüksek çıkıyor, çünkü kadınlar çoğunlukla neredeyse herkesi geri çeviren bölümlere başvurmuş.
+1973'te Berkeley'in en büyük altı bölümü başvuran erkeklerin %44,5'ini, kadınların %30,4'ünü kabul etmiş. Tablo çok açık görünüyor. Aynı başvuruları bölüm bölüm ayırınca altı bölümün dördünde kadınların kabul oranı daha yüksek çıkıyor, çünkü kadınlar çoğunlukla başvuranların çoğunu geri çeviren bölümlere başvurmuş.
 
 Satış raporlarında, anketlerde ve A/B testlerinde de aynı şey oluyor. Bu R paketi o tablolar için: fark gerçek mi, ne kadar büyük ve hangi gözeden geliyor, onu söylüyor.
 

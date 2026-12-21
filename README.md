@@ -16,7 +16,7 @@
   <a href="#try-it">Try it</a> · <a href="#which-question-which-function">Which question, which function</a> · <a href="#why-trust-it">Why trust it</a> · <a href="README.tr.md">Türkçe</a>
 </p>
 
-In 1973 the six largest departments at Berkeley admitted 44.5% of the men who applied and 30.4% of the women. It looks like an open and shut case. Split the same applications by department and women had the higher rate in four of the six. They had mostly applied to the departments that turned almost everyone away.
+In 1973 the six largest departments at Berkeley admitted 44.5% of the men who applied and 30.4% of the women. It looks like an open and shut case. Split the same applications by department and women had the higher rate in four of the six. They had mostly applied to the departments that turned most applicants away.
 
 The same thing happens in sales reports, surveys and A/B tests. This R package is for those tables: it tells you whether a difference is real, how big it is, and which cell causes it.
 
