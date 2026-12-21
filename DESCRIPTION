@@ -1,0 +1,21 @@
+Package: kategorik
+Type: Package
+Title: Kategorik Veri Analizi: Çapraz Tablolar, Oran Karşılaştırmaları ve Bağımsızlık Testleri
+Version: 0.1.0
+Authors@R: person("Furkan", "Akduman", role = c("aut", "cre"),
+    email = "250136320+FlyerFukas@users.noreply.github.com")
+Description: Kategorik veri yöntemlerinin test edilmiş
+    uygulaması: ham veriden iki / üç yönlü çapraz tablo, ortak / marjinal /
+    koşullu olasılıklar, iki kitle oranı farkının Z testi (havuzlu ve ayrı
+    varyanslı), kısmi risk (göreli risk) ve odds oranı ile log ölçekli güven
+    aralıkları, Pearson ki-kare ve olabilirlik oranı (G^2) bağımsızlık testleri,
+    düzeltilmiş (Haberman) artıklarla farkı yaratan hücrenin bulunması. Her hesap
+    Türkçe yorumlu, varsayım denetimli bir "sonuc" nesnesi döndürür; Python
+    projeleri için JSON köprüsü (inst/cli.R) vardır.
+License: file LICENSE
+Encoding: UTF-8
+Depends: R (>= 4.1)
+Imports: stats, jsonlite
+Suggests: testthat (>= 3.0.0), vcd, MASS
+Config/testthat/edition: 3
+Config/roxygen2/version: 8.1.1
